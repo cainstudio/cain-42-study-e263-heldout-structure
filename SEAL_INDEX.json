@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e263-heldout-structure-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e263-heldout-structure-2026-11-25/",
+   "decision_id": "fd_14e07c4228374dccbf0b4090",
+   "ip_flagged": 0,
+   "merkle_root": "836a62f3ad39c097704d28870dcfdfe9ed0a1529fd56017b208208417d8bb766",
+   "seal_label": "OMEGA-000000213",
+   "seal_number": 213,
+   "sealed_at": "2026-11-25T12:36:04Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e263_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e263.verify.v1\", \"checks\": 25, \"passed\": 25, \"failed\": [], \"verdict\": \"HELD_OUT_STRUCTURE_SUPPORTED\"}"
+  }
+ }
+}

@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e263-heldout-structure-2026-11-25",
+  "seal": "OMEGA-000000213",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T12:36:04Z",
+  "sealed_merkle_root": "836a62f3ad39c097704d28870dcfdfe9ed0a1529fd56017b208208417d8bb766",
+  "root_matches": true,
+  "study_verdict": "HELD_OUT_STRUCTURE_SUPPORTED"
+ }
+]
